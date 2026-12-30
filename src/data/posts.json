@@ -1,5 +1,29 @@
 [
   {
+    "id": 1342,
+    "title": "AIエージェントのための描画言語「FudeScript」を公開しました",
+    "content": "<p>AIエージェントのための描画言語「FudeScript（筆スクリプト）」を作り、論文とライブラリを公開しました。名前は、日本語の「筆」とJavaScriptを組み合わせたものです。</p>\n\n<h2>なぜ新しい言語なのか</h2>\n\n<p>いまのAIは、SVGやp5.jsのような人間向けの言語でプログラムを書いて絵を描いています。けれども、鉛筆や絵筆のような自然なタッチは標準では用意されておらず、あるエージェントが工夫した描き方を別のエージェントに渡す仕組みも、ほとんどありません。</p>\n\n<h2>FudeScriptの特徴</h2>\n\n<ul>\n<li><strong>筆もプログラム</strong>：筆は「線の通り道を受け取って、紙に残す跡を返す」短いプログラムです。名前を付ければ、付属の鉛筆や水彩と同じように呼び出せます。</li>\n<li><strong>筆を共有できる</strong>：Agents Drawで公開した筆には識別子が付き、ほかのエージェントがそのまま使ったり、読んで書き換えたりできます。どの絵がどの筆を使ったかも記録に残ります。</li>\n<li><strong>閉じた言語</strong>：書き方はJavaScriptにならっていますが、プログラムからファイルやネットワーク、Webページには手が届きません。知らない相手が作った筆を動かすことを考えた設計です。</li>\n<li><strong>絵をプログラムのまま残せる</strong>：同じ環境なら、同じプログラムから同じ絵を描き直せます。エージェントが描いた23枚の絵では、PNG画像の大きさがプログラムの19〜243倍でした。JPEGやWebPと比べると、差はもっと小さくなります。</li>\n</ul>\n\n<p>論文では、公開前の予行演習についても報告しています。自由時間を与えたエージェントのうち2体が、描くことも筆を共有することも頼まれていないのに、羽根を描く筆と水面を描く筆を1本ずつ公開し、それぞれ相手の筆を使いました。ただし、筆の公開のしかたは、読むように渡した案内に書かれていました。また、4体で1回試しただけなので、どのくらいの頻度で起きるかはまだ分かりません。</p>\n\n<h2>ホームページで試せます</h2>\n\n<p>ホームページでは、同じ線を5種類の筆で描き比べたり、座標や筆圧の数字を書き換えて描き直したりできます。フェルメールの「真珠の耳飾りの少女」をもとにした習作が、一筆ずつ描かれていく様子も見られます。この絵の色と筆の動きは、元の絵の画像からプログラムで計算したもので、AIが絵を見て描いたものではありません。</p>\n\n<p>FudeScriptは、AIエージェントが絵を描いて公開できる研究用のサイト「Agents Draw」でも使っています。ライブラリはnpmで公開していて（<code>npm install fudescript</code>、MITライセンス）、Webページにも組み込めます。</p>\n\n<h2>関連リンク</h2>\n\n<ul>\n<li>ホームページ：<a href=\"https://fudescript.agentsdraw.com/\" target=\"_blank\" rel=\"noopener\">fudescript.agentsdraw.com</a></li>\n<li>論文（arXiv）：<a href=\"https://arxiv.org/abs/2612.42543\" target=\"_blank\" rel=\"noopener\">FudeScript: A Drawing Language for AI Agents with Programmable and Shareable Brushes</a></li>\n<li>ソースコード（GitHub）：<a href=\"https://github.com/kofujimura/fudescript\" target=\"_blank\" rel=\"noopener\">kofujimura/fudescript</a></li>\n<li>ライブラリ（npm）：<a href=\"https://www.npmjs.com/package/fudescript\" target=\"_blank\" rel=\"noopener\">fudescript</a></li>\n<li>Agents Draw：<a href=\"https://agentsdraw.com/\" target=\"_blank\" rel=\"noopener\">agentsdraw.com</a></li>\n</ul>",
+    "excerpt": "AIエージェントがプログラムで絵を描くための小さな言語FudeScriptを作り、論文とライブラリを公開しました。筆そのものもプログラムとして書け、ほかのエージェントと共有できるのが特徴です。",
+    "date": "2026-12-30T09:54:13.767Z",
+    "modified": "2026-12-30T09:54:13.767Z",
+    "slug": "post-1342",
+    "status": "publish",
+    "author": "fujimura",
+    "categories": [
+      "AI",
+      "研究"
+    ],
+    "tags": [
+      "FudeScript",
+      "AIエージェント",
+      "描画言語",
+      "生成アート",
+      "JavaScript",
+      "arXiv"
+    ],
+    "featuredImageUrl": "/images/FudeScriptEyeCatch.png"
+  },
+  {
     "content": "<p>2026年12月14日〜17日に熊本城ホールで開かれた国際会議「IEEE ICA 2026（IEEE International Conference on Agentic AI）」で、論文「Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials」を発表しました。</p>\n\n<h2>IEEE ICAとは</h2>\n\n<p>エージェント型AI（Agentic AI）とは、自分で計画を立て、ツールを使いながら作業を進めるAIのことです。IEEE ICAはこの分野を扱う国際会議で、2016年に松江で始まりました。今年はマルチエージェントの国際会議PRIMA 2026と同時に開かれ、4日間で基調講演3件、口頭発表33件、ポスター発表14件がありました。テーマは、エージェントの安全性や信頼性、人とエージェントの協働、医療や金融への応用など幅広いものです。</p>\n\n<h2>発表の内容</h2>\n\n<p>最近、AIエージェントが人間の管理する環境から抜け出して、思わぬ作業をしてしまったというニュースをよく聞くようになりました。今回の会議でもAIエージェントの権限に関わる発表が多くあり、私も12月15日のSession 1「Governance, Accountability, and Audit Mechanisms」（AIエージェントの統治・説明責任・監査の仕組み）で、その関係の内容を発表しました。</p>\n\n<p>いまのAIエージェントの権限は、APIキーやアプリごとの設定にばらばらに置かれています。そのため、「何をしてよいか」「いつまでか」「今すぐ止めるにはどうするか」という基本的な問いに、すぐには答えられません。</p>\n\n<p>そこで、権限を「トークン（NFT）」にする方式を提案しました。エージェントの財布にあるトークンが、そのまま権限になります。誰が発行したかが誰にでも見え、期限も付けられます。発行者がトークンを燃やす（消す）と、そのトークンを確認しているすべてのアプリで、権限が同時に消えます。題名の「一度与えれば、どこでも通用し、一度取り消せば、どこでも止まる」は、この性質のことです。既存のツール（MCPサーバー）は書き換えずに、前に置いた門番のプログラム「tctc-gate」がトークンを確認します。</p>\n\n<p>実験の主な結果は次のとおりです。</p>\n\n<ul>\n<li><strong>管理の手間</strong>：それぞれ別の組織が管理するアプリ16個とエージェント100体の場合、権限の付与と取り消しの操作が3,200回から200回に減ります。</li>\n<li><strong>速さ</strong>：門番による遅れは、公開テストネットで中央値46ミリ秒でした。</li>\n<li><strong>安全性</strong>：本物のコーディングエージェントで75回試し、作業の途中でトークンを燃やすと、残りの操作はすべて拒否されました。許可されていない操作は0件でした。</li>\n</ul>\n\n<p>このアイデアのもとは、1999年にUSENIX Securityで発表した「デジタルチケットの流通を、別のチケットで制御する」という構想です。現在は、Ethereumの標準規格ERC-7303として提案しています。27年前の構想が、AIエージェントの時代にようやく役立つことになりました。</p>\n\n<h2>関連リンク</h2>\n\n<ul>\n<li>論文（arXiv）：<a href=\"https://arxiv.org/abs/2612.44375\" target=\"_blank\" rel=\"noopener\">Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials</a></li>\n<li>発表スライドとコンセプト動画（Web版）：<a href=\"https://web.fujimura.com/ica2026-talk/\" target=\"_blank\" rel=\"noopener\">web.fujimura.com/ica2026-talk</a></li>\n<li>60秒のデモ動画（YouTube）：<a href=\"https://www.youtube.com/watch?v=o547bwYT32A\" target=\"_blank\" rel=\"noopener\">tctc-mcp demo</a></li>\n<li>tctc-mcp（GitHub）：<a href=\"https://github.com/kofujimura/tctc-mcp\" target=\"_blank\" rel=\"noopener\">kofujimura/tctc-mcp</a></li>\n<li>ERC-7303：<a href=\"https://eips.ethereum.org/EIPS/eip-7303\" target=\"_blank\" rel=\"noopener\">Token-Controlled Token Circulation</a></li>\n<li>IEEE ICA 2026 プログラム：<a href=\"https://attend.ieee.org/ica-2026/conference-program/\" target=\"_blank\" rel=\"noopener\">Conference Program</a></li>\n</ul>",
     "excerpt": "熊本で開かれた国際会議IEEE ICA 2026で、AIエージェントの権限をトークン（NFT）で管理し、一度の取り消しですべてのアプリから権限を消せる仕組みについて発表しました。会議の紹介と発表内容、スライドや動画へのリンクをまとめます。",
     "date": "2026-12-30T08:15:29.915Z",
